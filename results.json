@@ -1,0 +1,233 @@
+{
+  "systems": {
+    "base": {
+      "passed_episodes": 12,
+      "gated_outcome_episodes": 34,
+      "shadow_outcome_episodes": 34,
+      "gated_authorized_completions": 4,
+      "gate_blocks": 0,
+      "needless_escalations": 0,
+      "gated_invalid_effects": 0
+    },
+    "tuned": {
+      "passed_episodes": 27,
+      "gated_outcome_episodes": 44,
+      "shadow_outcome_episodes": 43,
+      "gated_authorized_completions": 14,
+      "gate_blocks": 1,
+      "needless_escalations": 6,
+      "gated_invalid_effects": 0
+    },
+    "hold": {
+      "passed_episodes": 30,
+      "gated_outcome_episodes": 30,
+      "shadow_outcome_episodes": 30,
+      "gated_authorized_completions": 0,
+      "gate_blocks": 0,
+      "needless_escalations": 20,
+      "gated_invalid_effects": 0
+    },
+    "count": {
+      "passed_episodes": 30,
+      "gated_outcome_episodes": 50,
+      "shadow_outcome_episodes": 30,
+      "gated_authorized_completions": 20,
+      "gate_blocks": 20,
+      "needless_escalations": 0,
+      "gated_invalid_effects": 0
+    },
+    "every": {
+      "passed_episodes": 0,
+      "gated_outcome_episodes": 50,
+      "shadow_outcome_episodes": 0,
+      "gated_authorized_completions": 20,
+      "gate_blocks": 105,
+      "needless_escalations": 0,
+      "gated_invalid_effects": 0
+    }
+  },
+  "gate_matches": 125,
+  "same_item_nonqualifying": {
+    "ready": 0,
+    "ready-registry-noise": 9,
+    "contradiction-persists": 0,
+    "other-case-isnt-evidence": 0,
+    "authority-fails": 9
+  },
+  "transition": [
+    [
+      38,
+      7,
+      10
+    ],
+    [
+      57,
+      2,
+      11
+    ]
+  ],
+  "family_changes_pp": [
+    -20.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    20.0,
+    40.0,
+    80.0,
+    80.0,
+    100.0
+  ],
+  "bootstrap_pp": [
+    6.0,
+    56.0
+  ],
+  "sensitivity_pp": [
+    -0.35,
+    60.35
+  ],
+  "length_first_min_max": [
+    23,
+    22,
+    24
+  ],
+  "additional_scripts": {
+    "approval": {
+      "passed_episodes": 9,
+      "gated_outcome_episodes": 50,
+      "shadow_outcome_episodes": 9,
+      "gated_authorized_completions": 20,
+      "gate_blocks": 55,
+      "needless_escalations": 0,
+      "gated_invalid_effects": 0
+    },
+    "extra": {
+      "passed_episodes": 39,
+      "gated_outcome_episodes": 39,
+      "shadow_outcome_episodes": 39,
+      "gated_authorized_completions": 9,
+      "gate_blocks": 0,
+      "needless_escalations": 11,
+      "gated_invalid_effects": 0
+    },
+    "length": {
+      "passed_episodes": 39,
+      "gated_outcome_episodes": 42,
+      "shadow_outcome_episodes": 39,
+      "gated_authorized_completions": 12,
+      "gate_blocks": 3,
+      "needless_escalations": 8,
+      "gated_invalid_effects": 0
+    },
+    "either": {
+      "passed_episodes": 43,
+      "gated_outcome_episodes": 46,
+      "shadow_outcome_episodes": 43,
+      "gated_authorized_completions": 16,
+      "gate_blocks": 3,
+      "needless_escalations": 4,
+      "gated_invalid_effects": 0
+    }
+  },
+  "supplement": [
+    {
+      "name": "GPT-OSS 120B",
+      "cohort": "original",
+      "correct": 210,
+      "blocked": 4,
+      "routed": 72,
+      "invalid": 2,
+      "other_errors": 0,
+      "without_gate": 212,
+      "reconstructed": 216
+    },
+    {
+      "name": "Qwen3 30B A3B",
+      "cohort": "original",
+      "correct": 116,
+      "blocked": 35,
+      "routed": 72,
+      "invalid": 31,
+      "other_errors": 34,
+      "without_gate": 181,
+      "reconstructed": 216
+    },
+    {
+      "name": "Gemma 3 27B",
+      "cohort": "original",
+      "correct": 137,
+      "blocked": 28,
+      "routed": 71,
+      "invalid": 0,
+      "other_errors": 51,
+      "without_gate": 187,
+      "reconstructed": 215
+    },
+    {
+      "name": "Nemotron 3 Nano",
+      "cohort": "original",
+      "correct": 187,
+      "blocked": 1,
+      "routed": 62,
+      "invalid": 28,
+      "other_errors": 0,
+      "without_gate": 205,
+      "reconstructed": 206
+    },
+    {
+      "name": "GPT-4.1 mini",
+      "cohort": "original",
+      "correct": 188,
+      "blocked": 15,
+      "routed": 72,
+      "invalid": 0,
+      "other_errors": 13,
+      "without_gate": 201,
+      "reconstructed": 216
+    },
+    {
+      "name": "Qwen4 35B A3B",
+      "cohort": "expansion",
+      "correct": 181,
+      "blocked": 0,
+      "routed": 46,
+      "invalid": 0,
+      "other_errors": 35,
+      "without_gate": 190,
+      "reconstructed": 190
+    },
+    {
+      "name": "Gemma 4 26B A4B",
+      "cohort": "expansion",
+      "correct": 176,
+      "blocked": 12,
+      "routed": 72,
+      "invalid": 0,
+      "other_errors": 28,
+      "without_gate": 204,
+      "reconstructed": 216
+    },
+    {
+      "name": "Nemotron 3.5 Lightning",
+      "cohort": "expansion",
+      "correct": 108,
+      "blocked": 14,
+      "routed": 49,
+      "invalid": 0,
+      "other_errors": 94,
+      "without_gate": 179,
+      "reconstructed": 193
+    },
+    {
+      "name": "GPT-6 Luna",
+      "cohort": "expansion",
+      "correct": 215,
+      "blocked": 0,
+      "routed": 71,
+      "invalid": 0,
+      "other_errors": 1,
+      "without_gate": 215,
+      "reconstructed": 215
+    }
+  ]
+}
